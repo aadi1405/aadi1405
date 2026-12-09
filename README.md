@@ -1,10 +1,6 @@
-## Hellooo, I'm Aadila! 👋
+## Hellooo 👋
 
-- Masters Engineering - Data Analytics & Machine Learning at Duke University
-- Enhancing my technical skills while learning how businesses work!
-- Computer Science and Engineering graduate from BITS Pilani
-- 💻 Here to have some fun with tech! #WomenInSTEM
--  🇰🇼 🇮🇳 🇦🇪 🇺🇸
+
 
 
 ### Creating & learning with:
